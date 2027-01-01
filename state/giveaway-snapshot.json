@@ -4,9 +4,9 @@
     "bonus_entries_in_copy_on_theme": "false",
     "custom_block_text": "Today's Flash Giveaways and",
     "end_date": "January 10, 2027 02:00:00",
-    "flash_giveaway_desktop_banner": "https://cdn.shopify.com/s/files/1/0640/9381/5021/files/DESKTOP_-_dec_31_2026.webp?v=1798703197",
-    "flash_giveaway_end_date": "January 01, 2027 02:00:00",
-    "flash_giveaway_mobile_banner": "https://cdn.shopify.com/s/files/1/0640/9381/5021/files/MOBILE_-_dec_31_2026.webp?v=1798703198",
+    "flash_giveaway_desktop_banner": "https://cdn.shopify.com/s/files/1/0640/9381/5021/files/DESKTOP_-_Jan_1_2027.webp?v=1798787006",
+    "flash_giveaway_end_date": "January 02, 2027 02:00:00",
+    "flash_giveaway_mobile_banner": "https://cdn.shopify.com/s/files/1/0640/9381/5021/files/MOBILE_-_Jan_1_2027.webp?v=1798787006",
     "flash_giveaway_start_date": "November 24, 2025 00:00:01",
     "flash_giveaway_timer_copy": "GIVEAWAYS END IN:",
     "giveaway_timer_copy": "GIVEAWAY ENDS IN:",
@@ -14,7 +14,7 @@
     "mps_announcement_bar_texts": "[\"Today's Deal: $20 Discount + FREE Golden Ticket to WIN $120,000! Code: Gold20\",\"BBG28 Winner: John Kim of Detroit, Michigan! He chose $60,000 cash!\"]",
     "mps_homepage_announcement_bar_texts": "[\"Today's Deal: $20 Discount + FREE Golden Ticket to WIN $120,000! Code: Gold20 \",\"BBG28 Winner: John Kim of Detroit, Michigan! He chose $60,000 cash!\"]",
     "number": "29",
-    "pdp_images": "[\"gid://shopify/MediaImage/48485924700397\",\"gid://shopify/MediaImage/48485923619053\",\"gid://shopify/MediaImage/48485924667629\"]",
+    "pdp_images": "[\"gid://shopify/MediaImage/48509198860525\",\"gid://shopify/MediaImage/48509198827757\",\"gid://shopify/MediaImage/48509198893293\"]",
     "prize_text": "BBG29: $60,000 + BBG30: $60,000",
     "show_timer_progress_bar": "false",
     "start_date": "December 7, 2026 00:00:01",
@@ -22,11 +22,11 @@
     "video_url": "https://cdn.shopify.com/videos/c/o/v/fb817b0f3da742ceb9a595313d78518e.mp4",
     "vip_order_protection_multiplier": "25"
   },
-  "lastRotationMs": 1798784429113,
-  "updatedAt": "2027-01-01T06:20:29.113Z",
+  "lastRotationMs": 1798790989227,
+  "updatedAt": "2027-01-01T08:09:49.227Z",
   "entries": [
     {
-      "at": "2027-01-01T06:20:29.113Z",
+      "at": "2027-01-01T08:09:49.227Z",
       "rotated": true,
       "changes": [
         {
@@ -37,17 +37,17 @@
         {
           "field": "flash_giveaway_desktop_banner",
           "old": "https://cdn.shopify.com/s/files/1/0640/9381/5021/files/DESKTOP_-_Nov_18_2026.webp?v=1794985280",
-          "new": "https://cdn.shopify.com/s/files/1/0640/9381/5021/files/DESKTOP_-_dec_31_2026.webp?v=1798703197"
+          "new": "https://cdn.shopify.com/s/files/1/0640/9381/5021/files/DESKTOP_-_Jan_1_2027.webp?v=1798787006"
         },
         {
           "field": "flash_giveaway_end_date",
           "old": "November 19, 2026 02:00:00",
-          "new": "January 01, 2027 02:00:00"
+          "new": "January 02, 2027 02:00:00"
         },
         {
           "field": "flash_giveaway_mobile_banner",
           "old": "https://cdn.shopify.com/s/files/1/0640/9381/5021/files/MOBILE_-_Nov_18_2026.webp?v=1794985283",
-          "new": "https://cdn.shopify.com/s/files/1/0640/9381/5021/files/MOBILE_-_dec_31_2026.webp?v=1798703198"
+          "new": "https://cdn.shopify.com/s/files/1/0640/9381/5021/files/MOBILE_-_Jan_1_2027.webp?v=1798787006"
         },
         {
           "field": "mps_announcement_bar_texts",
@@ -67,7 +67,7 @@
         {
           "field": "pdp_images",
           "old": "[\"gid://shopify/MediaImage/47144661287149\",\"gid://shopify/MediaImage/47144661680365\"]",
-          "new": "[\"gid://shopify/MediaImage/48485924700397\",\"gid://shopify/MediaImage/48485923619053\",\"gid://shopify/MediaImage/48485924667629\"]"
+          "new": "[\"gid://shopify/MediaImage/48509198860525\",\"gid://shopify/MediaImage/48509198827757\",\"gid://shopify/MediaImage/48509198893293\"]"
         },
         {
           "field": "prize_text",
